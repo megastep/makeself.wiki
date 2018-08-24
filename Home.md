@@ -1,4 +1,5 @@
-makeself-archives should be opened encoded UTF-7.
+makeself-archives should be opened encoded UTF-7 , unless you used  **--base64** , 
+in which case regular UTF-8 is just fine.
 
 So if you use the Kate texteditor of KDE, then set fallback-encoding to UTF-7.
 
